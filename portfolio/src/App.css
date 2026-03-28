@@ -1,0 +1,50 @@
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.head {
+  width: 95%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logos {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  user-select: none;
+}
+
+.logos img:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.greetings{
+  width: 95%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.right-side{
+  width: 100%;
+  height: 90%;
+
+  position: relative;
+
+  border: 10px solid red;
+}
+
+.right-side img{
+  width: 10rem;
+  position: absolute;
+  width: 100%;
+}
